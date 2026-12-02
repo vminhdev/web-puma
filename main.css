@@ -1,0 +1,408 @@
+/* resset css */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-size: 62.5%;
+    font-family: sans-serif;
+}
+/* khai báo hàm  */
+:root {
+    --text-color:#333;
+}
+
+/* header */
+.header {
+    top:0;
+    left:0;
+    width: 100%;
+    height:80px;
+    display: flex;
+    align-items: center;
+    position: fixed;
+    padding:0 40px;
+    background-color: #191919;
+    justify-content: space-between;
+    z-index: 1000;
+}
+
+.header__list {
+    list-style: none;
+    display: flex;
+    align-items: center;
+}
+
+.header__item {
+    margin-right: 42px;
+}
+
+.header__item-logo {
+    width: 40px;
+    height:32px;
+    margin-left: 123px;
+    object-fit: cover;
+}
+
+.header__item-link {
+    font-size: 1.6rem;
+    color:white;
+    line-height: 80px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.header__item-link:hover {
+    color:#999;
+}
+.header__item-btn-icon, .header__item-btn-icon-check {
+    font-size: 1.8rem;
+    color:white;
+}
+
+.header__item-btn-icon:hover {
+    color:#c8c8c8;
+}
+
+.header__item:last-child .header__item-btn-icon {
+    margin-right: 123px;
+}
+
+.header__item-btn {
+    color:white;
+    background: transparent;
+    outline: none;
+    width: 170px;
+    height:40px;
+    border:1px solid #8c9198;
+    font-size: 2rem;
+}
+
+.header__item-btn > .header__item-btn-icon-check {
+    margin-right:14px;
+}
+
+.header__item-btn:hover {
+    border:1px solid #fff;
+}
+
+/* phần css thanh menu cấp 2 */
+.header__item-link--woman,
+.header__item-link--man,
+.header__item-link--lifestyle,
+.header__item-link--sport {
+    position: static;
+}
+
+.header-menu { /* css chung cho cả 5 cột */
+    position: absolute;
+    width: 100%;
+    min-height:320px;
+    top:100%;
+    left:0;
+    padding:0 172px;
+    background-color: #fff;
+}
+
+.header__item-link--woman::before { /* cầu nối */
+    content: "";
+    position: absolute;
+    top: 45px;
+    left: 220px;
+    width: 70px;
+    height: 35px;
+    /* background-color: red; */
+}
+
+.header__item-link--man::before { /* cầu nối */
+    content: "";
+    position: absolute;
+    top: 45px;
+    left: 290px;
+    width: 70px;
+    height: 35px;
+    /* background-color: blue; */
+}
+
+.header__item-link--lifestyle::before { /* cầu nối */
+    content: "";
+    position: absolute;
+    top: 45px;
+    left: 360px;
+    width: 111px;
+    height: 35px;
+    /* background-color: green; */
+}
+
+.header__item-link--sport::before { /* cầu nối */
+    content: "";
+    position: absolute;
+    top: 45px;
+    left: 471px;
+    width: 111px;
+    height: 35px;
+    /* background-color: yellow; */
+}
+
+.header__item-link--woman:hover .header-menu-one,
+.header__item-link--man:hover .header-menu-two,
+.header__item-link--lifestyle:hover .header-menu-three,
+.header__item-link--sport:hover .header-menu-four {
+    display: block;
+}
+
+.header-menu-one,
+.header-menu-two,
+.header-menu-three,
+.header-menu-four {
+    display: none;
+}
+
+.header-menu__container {
+    display: flex;
+    justify-content: space-around;
+}
+
+.header-menu__container-three {
+    display: flex;
+    justify-content:flex-start;
+    gap:42px;
+}
+
+.header-menu__column {
+    display: flex;
+    flex-direction: column;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+.header-menu__column-link {
+    font-size: 1.8rem;
+    color:#777;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.header-menu__column-heading {
+    color:black;
+    font-size: 1.6rem;
+    border-bottom: 2px solid black;
+    width: 288px;
+    margin-bottom: 10px;
+    padding-bottom: 15px;
+}
+
+.header-menu__column-heading:hover {
+    color:rgb(95, 95, 95);
+}
+
+.header-menu__column > span {
+    font-size: 1.5rem;
+    font-weight: 100;
+    color:#999;
+    margin-bottom: 15px;
+}
+
+.header-menu__column > span:hover {
+    color:#444;
+}
+
+/* container */
+.container {
+    width: 100%;
+    padding: 115px 173px 0 173px;
+    /* background-color: #c8c8c8; */
+}
+
+.app {
+    width: 100%;
+    min-height: 2000px;
+}
+
+.app-list {
+    list-style: none;
+    display: flex;
+    gap:38px;
+}
+
+.app-list__item-link {
+    font-size: 1.6rem;
+    text-decoration: none;
+    font-weight: 700;
+    color:var(--text-color);
+}
+
+.app-balo {
+    display: flex;
+    gap:20px;
+    align-items: center;
+    padding-top: 25px;
+}
+
+.app-balo__heading {
+    font-size: 3.2rem;
+    color:black;
+    font-weight: 700;
+}
+
+.app-balo__text {
+    font-size: 1.5rem;
+    font-weight: 200;
+    color:#908f8f;
+}
+
+.app-navigation {
+    border-top: 1px solid #dfdfdf;
+    border-bottom: 1px solid #dfdfdf;
+    padding:21px 73px;
+    margin-top: 35px;
+    display: flex;
+    position: sticky;
+    gap:10px;/* đẩy các item con cách nhau 10px */
+    top:80px; /* bị đẩy và nằm dưới đỉnh trang 80px và nằm đúng dưới chân header */
+    background-color:rgba(255, 255, 255, 0.9);/* làm background mờ phần navigation */
+    z-index: 900;
+}
+
+.app-navigation__btn {
+    min-width: 98px;
+    height:40px;
+    outline: none;
+    border-radius: 3px;
+    border:1px solid #a1a8af;
+    background: transparent;
+    font-size: 1.6rem;
+    font-weight: 700;
+    color:black;
+    padding:0 21px;
+}
+
+.app-navigation__btn-icon {
+    font-size: 1.2rem;
+    margin-left: 10px;
+}
+
+.app-navigation__btn:hover {
+    border:1px solid #3e3e3e;
+}
+
+.app-product {
+    display: flex;
+    justify-content: space-around;
+}
+
+.app-product__item {
+    width: 360px;
+    height: 510px;
+    margin-top: 23px;
+    overflow-wrap: break-word;
+}
+
+.app-product__img {
+    width: 360px;
+    height:360px;
+    object-fit: cover;
+}
+
+.app-product__text {
+    font-size: 1.2rem;
+    color:#888;
+    font-weight: 300;
+    margin-top: 26px;
+}
+
+.app-product__list {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+}
+
+.app-product__list-item {
+    font-size: 1.6rem;
+    color:black;
+    font-weight: 600;
+    margin-top: 26px;
+}
+
+.app-product__heading {
+    color:#cf3030;
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-top: 26px;
+}
+
+/* footer */
+.footer {
+    width: 100%;
+    height: 422px;
+    background-color: #191919;
+    margin-top: 20px;
+}
+
+.footer-container {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: space-around;
+}
+
+.footer-heading {
+    font-size: 1.8rem;
+    color:#fff;
+    font-weight: 500;
+    margin:20px 0 10px 0 ;
+}
+
+.footer-text {
+    font-size: 1.4rem;
+    color:#fff;
+    font-weight: 300;
+    margin:15px 0 15px 0;
+}
+
+.footer-column__register {
+    display: flex;
+    margin:20px 0 20px 0;
+    gap:5px;
+}
+
+.footer-column__register > input {
+    width: 320px;
+    color:#333;
+    font-size: 1.4rem;
+    padding:15px 11px;
+    background-color: white;
+    border:none;
+    outline: none;
+    border-radius: 2px;
+}
+
+.footer-column__register > button {
+    font-size: 1.6rem;
+    font-weight: 600;
+    color:black;
+    border-radius: 2px;
+    padding:0 40px;
+    background-color: white;
+    border:none;
+    outline: none;
+    cursor: pointer;
+}
+
+.footer-column__register > button:hover {
+    background-color: rgb(231, 231, 231);
+}
+
+.footer-column__icon {
+    display: flex;
+    gap:15px;
+}
+
+.footer-column__icon > i {
+    font-size: 3rem;
+    color:#fff;
+    cursor: pointer;
+}
+
+.footer-column__icon > i:hover {
+    color:#dedede;
+}
